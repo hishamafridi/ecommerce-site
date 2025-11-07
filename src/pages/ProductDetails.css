@@ -1,0 +1,82 @@
+/* ProductDetails.css */
+
+/* Container for the product details page */
+.product-details {
+  display: flex;
+  gap: 30px;
+  margin: 50px auto;       /* centers the container */
+  align-items: flex-start;
+  max-width: 1000px;       /* limits container width */
+  flex-wrap: nowrap;        /* row layout on desktop */
+}
+
+/* Product image styling */
+.product-image {
+  width: 320px;             /* fixed width */
+  height: 320px;            /* fixed height */
+  object-fit: contain;      /* keeps aspect ratio */
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  flex-shrink: 0;           /* prevents image from stretching */
+}
+
+/* Product info container */
+.product-info {
+  flex: 1;
+  max-width: 600px;
+}
+
+/* Product title */
+.product-info h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+/* Product details paragraphs */
+.product-info p {
+  margin: 5px 0;
+  color: #333;
+}
+
+/* Add to cart button */
+.add-btn {
+  background-color: #4caf50;
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.add-btn:hover {
+  background-color: #43a047;
+}
+
+/* Back button */
+.back-btn {
+  display: inline-block;
+  margin-left: 15px;
+  color: #2196f3;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* Responsive for smaller screens */
+@media (max-width: 768px) {
+  .product-details {
+    flex-direction: column; /* stack image and info */
+    align-items: center;
+    margin: 20px;
+  }
+
+  .product-image {
+    width: 90%;  /* scales image for small screens */
+    height: auto;
+  }
+
+  .product-info {
+    max-width: 100%;
+  }
+}

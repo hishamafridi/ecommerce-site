@@ -1,0 +1,54 @@
+.order-success-container {
+  max-width: 700px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+  text-align: center; /* Center all text inside */
+}
+
+.order-success-container h2 {
+  color: #28a745;
+  margin-bottom: 20px;
+}
+
+.order-details {
+  margin-top: 20px;
+  text-align: center; /* Center order info */
+}
+
+.order-details h3 {
+  margin-top: 15px;
+  color: #333;
+}
+
+.order-details p,
+.order-details li {
+  margin: 5px 0;
+  font-size: 16px;
+}
+
+.order-details ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.back-home-btn {
+  margin-top: 25px;
+  padding: 12px 25px;
+  background-color: #28a745; /* Green button */
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.back-home-btn:hover {
+  background-color: #218838; /* Darker green on hover */
+}
